@@ -1,0 +1,48 @@
+{
+  "language": "zh-cn or en or bilingual",
+  "author": "L@",
+  "product": {
+    "name": "string",
+    "category": "string",
+    "target_audience": "string",
+    "main_selling_points": ["string"],
+    "proof_available": ["string"],
+    "offer": "string"
+  },
+  "script_variants": [
+    {
+      "variant_id": "string",
+      "angle": "string",
+      "hook_type": "string",
+      "duration_seconds": 30,
+      "first_three_seconds": {
+        "hook_text": "string",
+        "visual_first_frame": "string",
+        "viewer_reason_to_continue": "string"
+      },
+      "scenes": [
+        {
+          "scene_id": "string",
+          "time_range": "0-3s",
+          "objective": "string",
+          "visual_prompt": "string",
+          "voiceover": "string",
+          "on_screen_text": "string",
+          "camera_direction": "string",
+          "action": "string",
+          "product_visibility": "string",
+          "props": ["string"],
+          "environment": "string",
+          "transition": "string",
+          "audio_or_sfx": "string",
+          "caption": "string",
+          "negative_prompt": "string",
+          "compliance_notes": "string"
+        }
+      ],
+      "cta": "string",
+      "why_it_should_work": "string",
+      "risks_or_needed_proof": ["string"]
+    }
+  ]
+}

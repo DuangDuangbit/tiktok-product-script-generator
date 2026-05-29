@@ -1,0 +1,21 @@
+{
+  "language": "zh-cn",
+  "product_name": "Example portable lint remover",
+  "category": "home and fashion care",
+  "target_market": "us",
+  "target_audience": "people who want clothes to look new without dry cleaning",
+  "main_selling_points": [
+    "removes lint and pilling quickly",
+    "portable size",
+    "easy to clean",
+    "works on sweaters, coats, and sofas"
+  ],
+  "proof_available": [
+    "before and after demo",
+    "close-up fabric result"
+  ],
+  "offer": "bundle discount available",
+  "desired_duration_seconds": 30,
+  "style": "ugc personal test",
+  "video_generation_needed": true
+}

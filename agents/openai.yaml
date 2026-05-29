@@ -1,0 +1,5 @@
+interface:
+  display_name: "TikTok Product Script Generator"
+  short_description: "Create TikTok Shop product-selling scripts, hooks, and AI video shot lists. Author: L@."
+  icon: "video"
+  color: "#000000"
